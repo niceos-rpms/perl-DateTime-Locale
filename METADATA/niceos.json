@@ -1,0 +1,111 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-datetime-locale:perl-datetime-locale:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(Config)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(File::ShareDir)",
+      "perl(File::ShareDir::Install) >= 0.06",
+      "perl(List::Util) >= 1.45",
+      "perl(Params::ValidationCompiler) >= 0.13",
+      "perl(Specio::Declare)",
+      "perl(Specio::Library::String)",
+      "perl(namespace::autoclean) >= 0.19"
+    ],
+    "Conflicts": [
+      "perl-DateTime <= 1:0.7000-3.fc16"
+    ],
+    "Requires": [
+      "perl(Dist::CheckConflicts) >= 0.02"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-DateTime-Locale@1.45-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "526106583b38ec8f6dc9d1946c380fe4acf153e226d70044ef7eec3d3e4118fa",
+  "metadata_format": 2,
+  "package_dir": "perl-DateTime-Locale",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-DateTime-Locale.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "DateTime-Locale-1.45.tar.gz",
+        "gost12": "fffa0553dec227585e39ada1033d23e4e0b66bb0fa88239187d4e479513745c4",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "DateTime-Locale-1.45.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/D/DR/DROLSKY/DateTime-Locale-1.45.tar.gz",
+        "sha256": "1bc56dc2ff4b3152612e1d474ca65071ae2c00912e3fa4bc6f5a99e5e7a1da68",
+        "size": 2059982,
+        "token": "https://cpan.metacpan.org/authors/id/D/DR/DROLSKY/DateTime-Locale-1.45.tar.gz",
+        "wanted": "DateTime-Locale-1.45.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.45-1",
+    "gost12": "ebb22d14234b123fc3afb78f234896d25d063ed92dc7eadf286e695a6d39c2c3",
+    "license": "( GPL-1.0-or-later OR Artistic-1.0-Perl ) AND Unicode-DFS-2015",
+    "name_tag": "perl-DateTime-Locale",
+    "preprocessed_sha256": "79d533741a475324b8f2b04bbd638ec3566fd4e2b6dd11232324544b621469a2",
+    "release": "1",
+    "sha256": "1a1205211378c43234c562aea6d20b39a4a71f4f315d1d6946b3308385043cec",
+    "summary": "Localization support for DateTime.pm",
+    "url": "https://metacpan.org/release/DateTime-Locale",
+    "version": "1.45"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

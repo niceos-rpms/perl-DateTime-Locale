@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/DateTime-Locale"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "( GPL-1.0-or-later OR Artistic-1.0-Perl ) AND Unicode-DFS-2015"
+          }
+        }
+      ],
+      "name": "perl-DateTime-Locale",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-DateTime-Locale"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.45-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1a1205211378c43234c562aea6d20b39a4a71f4f315d1d6946b3308385043cec"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "526106583b38ec8f6dc9d1946c380fe4acf153e226d70044ef7eec3d3e4118fa"
+        }
+      ],
+      "purl": "pkg:rpm/perl-DateTime-Locale@1.45-1",
+      "type": "library",
+      "version": "1.45-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1bc56dc2ff4b3152612e1d474ca65071ae2c00912e3fa4bc6f5a99e5e7a1da68"
+        }
+      ],
+      "name": "DateTime-Locale-1.45.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/D/DR/DROLSKY/DateTime-Locale-1.45.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "DateTime-Locale-1.45.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/DateTime-Locale"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "( GPL-1.0-or-later OR Artistic-1.0-Perl ) AND Unicode-DFS-2015"
+          }
+        }
+      ],
+      "name": "perl-DateTime-Locale",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-DateTime-Locale"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.45-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1a1205211378c43234c562aea6d20b39a4a71f4f315d1d6946b3308385043cec"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "526106583b38ec8f6dc9d1946c380fe4acf153e226d70044ef7eec3d3e4118fa"
+        }
+      ],
+      "purl": "pkg:rpm/perl-DateTime-Locale@1.45-1",
+      "type": "library",
+      "version": "1.45-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
